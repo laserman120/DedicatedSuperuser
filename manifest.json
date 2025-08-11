@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ToniMacaroni/RedLoader/main/MetadataSchema.json",
+  "id": "DedicatedSuperuser",
+  "author": "GLaD0S",
+  "version": "1.0.0",
+  "description": "A mod made for dedicated servers to execute commands as a client",
+  "gameVersion": "1.0.0",
+  "type": "Mod",
+  "platform": "Universal",
+  "url": "..."
+}
